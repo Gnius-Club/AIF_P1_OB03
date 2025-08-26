@@ -1,24 +1,236 @@
-<!-- 
-HTML Template for Missions, delete and replace with mission HTML
--->
 <!DOCTYPE html>
-<html lang="en">
-
+<html lang="es">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <link rel="stylesheet" href="style.css" />
-  <title>Gnius Club</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Playbook Sesión 3: El Alimento de las Máquinas</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" integrity="sha512-9usAa10IRO0HhonpyAIVpjrylPvoDwiPUiKdWk5t3PyolY1cOd4DSE0Ga+ri4AuTroPR5aQvXU9xC6qOPnzFeg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
 </head>
-
 <body>
-  <h1>
-    Playbook HTML Placeholder Template
-  </h1>
-  <p>
-    Replace with actual playbook code.
-  </p>
-  <script src="script.js"></script>
-</body>
 
+    <header>
+        <h1><span class="book-icon">📋</span> <strong>Playbook Sesión 3: El Alimento de las Máquinas</strong></h1>
+        <div class="header-widgets">
+            <div class="timer-container">
+                <span id="timer">⏱️ 00:00</span>
+                <button id="startStop">Start</button>
+                <button id="reset">Reset</button>
+            </div>
+            <div class="theme-toggle">
+                <i class="fas fa-sun"></i>
+                <label class="switch">
+                    <input type="checkbox" id="theme-toggle-input">
+                    <span class="slider round"></span>
+                </label>
+                <i class="fas fa-moon"></i>
+            </div>
+        </div>
+    </header>
+
+    <div class="main-container">
+        <aside class="activity-list">
+            <h2>Actividades</h2>
+            <ul>
+                <li><a href="#activity-0">📝</a></li>
+                <li><a href="#activity-1">1</a></li>
+                <li><a href="#activity-2">2</a></li>
+                <li><a href="#activity-3">3</a></li>
+            </ul>
+
+            <div class="sidebar-info">
+                <p>💡 Cada actividad está cuidadosamente diseñada para involucrar a los estudiantes.</p>
+                <p>⏱️ Se proporcionan estimaciones de tiempo para cada actividad para ayudarle a mantener el rumbo.</p>
+            </div>
+        </aside>
+
+        <main class="content">
+            <div class="progress-bar">
+                <div class="progress"></div>
+            </div>
+
+            <button id="toggle-dialogues">Mostrar todos los diálogos</button>
+
+            <!-- SECCIÓN "DE UN VISTAZO" (ANTES ACTIVITY-0) -->
+            <div class="activity-card" id="activity-0">
+                <h2><span class="book-icon">📝</span> De un Vistazo: Sesión Gnius</h2>
+                <p class="overview-subtitle">Resumen rápido de objetivos, materiales y preparación para el facilitador.</p>
+                <div class="overview-table-container">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th style="width: 50%;">Objetivos, Tácticas y Entregable</th>
+                                <th style="width: 50%;">Materiales Específicos y Preparación Previa</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>
+                                    <strong>Objetivos:</strong>
+                                    <ul>
+                                        <li>Entender qué son los <strong>datos</strong> a un nivel conceptual simple, como "información".</li>
+                                        <li>Aprender el concepto de <strong>clasificación</strong> a través de la organización de objetos.</li>
+                                        <li>Simular cómo una Inteligencia Artificial (IA) "ve" y "describe" el mundo a través de sus datos.</li>
+                                    </ul>
+                                    <strong>Secuencia de Clase:</strong>
+                                    <ul>
+                                        <li><strong class="tactic-highlight">⚡El Juego de las Cajas Misteriosas:</strong> Introducción a "datos" y "clasificación" de forma kinestésica.</li>
+                                        <li><strong class="tactic-highlight">⚡Yo Veo con mis Ojos de IA:</strong> Simulación de la percepción de una IA a través de la descripción de datos.</li>
+                                        <li><strong class="tactic-highlight">⚡Conectando con la Próxima Misión:</strong> Vinculación de los conceptos desconectados con futuras herramientas digitales.</li>
+                                    </ul>
+                                    <strong>Entregable Clave:</strong>
+                                    <ul>
+                                        <li>Participación activa y exitosa en la clasificación de objetos en las 'Cajas Misteriosas' y la descripción verbal de una imagen utilizando el concepto de 'datos'.</li>
+                                    </ul>
+                                </td>
+                                <td>
+                                    <strong>Materiales Específicos:</strong>
+                                    <ul>
+                                        <li><strong>Cajas Misteriosas (3-4):</strong> Cajas de cartón con etiquetas claras: "**ROJO** ❤️", "**REDONDO** 🔵", "**SUAVE** ☁️", y opcionalmente "**CUADRADO** 🟪".</li>
+                                        <li><strong>Colección de Objetos Variados:</strong> 15-20 objetos como pelotas rojas, bloques de LEGO, pompones suaves, cubos de madera, etc., que encajen en una, varias o ninguna categoría.</li>
+                                        <li><strong>Proyector.</strong></li>
+                                        <li><strong>Imagen para Proyectar:</strong> Una escena rica en detalles (granja, parque, playa).</li>
+                                    </ul>
+                                    <strong>Preparación Previa para ESTA Sesión:</strong>
+                                    <ol>
+                                        <li><strong>Prepara el "Banquete":</strong> Coloca todos los objetos variados en una pila o en una "Mesa del Banquete" en el centro del área de trabajo.</li>
+                                        <li><strong>Prepara las "Máquinas":</strong> Coloca las Cajas Misteriosas etiquetadas alrededor del salón, separadas unas de otras.</li>
+                                        <li><strong>Prepara la Proyección:</strong> Ten lista la imagen seleccionada para proyectarla fácilmente durante la Actividad 2.</li>
+                                    </ol>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+            <!-- FIN DE LA SECCIÓN "DE UN VISTAZO" -->
+
+            <div class="activity-card" id="activity-1">
+                <h2>⚡ Actividad 1: El Juego de las Cajas Misteriosas ⏰ 20 minutos</h2>
+                <p>Introducir el concepto de "datos" como información que describe algo, y "clasificación" como el proceso de organizar esa información.</p>
+                <div class="steps">
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 1: La Comida de las Máquinas ⏰ 5 minutos</h3>
+                            <p>(El facilitador reúne a los niños alrededor de la "Mesa del Banquete" de objetos con un aire de misterio).</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant">¡Hola, mis geniales programadores! La semana pasada, aprendimos a dar instrucciones como verdaderos jefes de robots. Hoy vamos a descubrir un secreto aún más grande. Las computadoras, los robots y la Inteligencia Artificial necesitan... ¡comer! Pero no comen sándwiches ni manzanas como nosotros.</p>
+                                <p class="dialogue assistant">(Baja la voz como si contara un secreto).</p>
+                                <p class="dialogue assistant">Ellos comen... ¡<strong>INFORMACIÓN</strong>! ¡Se alimentan de datos! Un 'dato' es simplemente un pedacito de información que describe algo. Por ejemplo, un dato sobre esta pelota <strong>(sostiene una pelota roja)</strong> es que su color es 'rojo'. Otro dato es que su forma es 'redonda'. Hoy, vamos a alimentar a unas máquinas muy hambrientas que tenemos por aquí.</p>
+                                <p class="dialogue assistant">(Señala las cajas etiquetadas alrededor del salón).</p>
+                                <p class="dialogue assistant">Esas cajas son nuestras máquinas. Pero son muy especiales... ¡cada una tiene un antojo diferente! Solo comen un tipo específico de información.</p>
+                            </div>
+                        </div>
+                    </div>
+                      <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 2: ¡A Clasificar el Banquete! ⏰ 12 minutos</h3>
+                            <p>(El facilitador explica la mecánica del juego y guía a los niños en su ejecución).</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant">Miren esta caja. <strong>(Se acerca a la caja 'ROJO' y lee la etiqueta en voz alta)</strong>. Dice 'ROJO'. ¡Esta máquina es una comedora de cosas rojas! Solo le gusta la información que sea 'roja'. Ahora miren esta otra. <strong>(Se acerca a la caja 'SUAVE')</strong>. Esta es una máquina com-p-l-e-t-a-m-e-n-t-e diferente. ¡Solo come cosas 'suaves'!</p>
+                                <p class="dialogue assistant">Su misión como entrenadores de máquinas es tomar un objeto del banquete, pensar en su información, en sus 'datos', y llevarlo a la caja correcta para alimentarla. Por ejemplo, este bloque de madera... ¿es rojo? No. ¿Es suave? ¡No! Entonces, ninguna de estas máquinas se lo va a querer comer. Pero este pompón... ¿a qué máquina le gustaría comérselo? (Deja que respondan). ¡Exacto! ¡A la máquina 'SUAVE'!</p>
+                                <p class="dialogue assistant">Ahora, ¿y esta manzana de juguete roja? Mmmm... ¡qué interesante! ¡Puede que le guste a más de una máquina! ¡Puede ser 'roja' Y 'redonda'! Eso es muy importante para las máquinas.</p>
+                                <p class="dialogue assistant">(Los niños, por turnos o en pequeños grupos, toman objetos y los llevan a la caja correspondiente. El facilitador narra el proceso).</p>
+                                <p class="dialogue assistant">¡Excelente! Están clasificando la información. ¡Le están dando a cada máquina exactamente los datos que le gustan! ... ¡Oh, veo que este bloque de LEGO no tiene casa! No pasa nada. No toda la información sirve para todas las máquinas. ¡Están aprendiendo a <strong>clasificar</strong>! Que es como ordenar los juguetes en la caja correcta. Las computadoras hacen esto todo el tiempo para entender el mundo.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 3: Reflexión del Alimento ⏰ 3 minutos</h3>
+                            <p>(Reúne al grupo de nuevo para consolidar el aprendizaje).</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant">¡Fantástico trabajo, entrenadores! Han alimentado a nuestras máquinas con los datos correctos. ¿Se dieron cuenta de algo? Para saber dónde iba cada objeto, tuvieron que... ¡<strong>observar</strong>! Tuvieron que fijarse en el color, la forma, cómo se sentía... ¡Esos son los datos! Aprender a observar es el primer paso para entender el lenguaje de las máquinas.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="activity-card" id="activity-2">
+                <h2>⚡ Actividad 2: Yo Veo con mis Ojos de IA ⏰ 15 minutos</h2>
+                <p>Simular cómo una IA "ve" el mundo, no como objetos completos, sino como una colección de datos y atributos, sentando las bases para la IA generativa.</p>
+                <div class="steps">
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 1: Describiendo como una Máquina ⏰ 5 minutos</h3>
+                            <p>(El facilitador proyecta la imagen de la escena, como la granja).</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant">Muy bien, equipo. Ahora vamos a hacer un ejercicio de imaginación muy poderoso. Vamos a intentar ver el mundo como si fuéramos una Inteligencia Artificial, como si nuestros ojos fueran una cámara.</p>
+                                <p class="dialogue assistant">Si yo, como persona, miro esta imagen, digo: 'Ah, es una granja'. ¡Fácil! Pero una IA es diferente. Una IA no ve 'una granja'. ¡No sabe qué es eso! Lo que una IA ve es una lista gigante de... (espera la respuesta de los niños) ¡<strong>DATOS</strong>! ¡Exacto!</p>
+                                <p class="dialogue assistant">(Señalando la imagen, el facilitador empieza a describir con voz robótica).</p>
+                                <p class="dialogue assistant">Bip-bop... Análisis de imagen... Yo veo: 'Objeto grande, color rojo, forma de casa, con techo puntiagudo'. También veo: 'Animal, color blanco, textura suave, hace un sonido beee'. Y veo: 'Cielo, color azul, con objeto blanco, forma de nube'. ¿Ven la diferencia? La IA describe todo pieza por pieza, dato por dato. No adivina, ¡solo describe lo que ve!</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 2: ¡Ahora son la IA! ⏰ 8 minutos</h3>
+                            <p>(El facilitador invita a los niños a participar, describiendo partes de la imagen o de la sala).</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant">¡Ahora es su turno! ¡Activen sus ojos de IA! Quiero que alguien mire esta imagen y, sin decir qué es, me dé sus datos. ¿Quién quiere intentar describir el tractor amarillo?</p>
+                                <p class="dialogue assistant">(Elige a un voluntario. Si dice "es un tractor", guíalo suavemente: "¡Casi! Pero una IA no sabe qué es un 'tractor'. ¿Qué datos ve? ¿De qué color es? ¿Qué forma tiene? ¿Tiene ruedas? ¿Cuántas? ¡Excelente!").</p>
+                                <p class="dialogue assistant">¡Fantástico! ¡Eso es pensar como una IA! Ahora, hagámoslo con algo de nuestro salón. ¿Quién puede describir la puerta sin decir la palabra 'puerta'?</p>
+                                <p class="dialogue assistant">(Deja que varios niños participen, describiendo la puerta, una silla, el escritorio, etc.).</p>
+                                <p class="dialogue assistant"><strong>⭐ Tip del Gnius Coach:</strong> Celebra cada descripción. <em>"¡Análisis perfecto! Has identificado los datos 'color café', 'forma rectangular', 'material madera'. ¡Tu procesador funciona de maravilla!"</em>. Esto convierte un ejercicio de descripción en un juego de rol tecnológico.</p>
+                            </div>
+                        </div>
+                    </div>
+                     <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 3: La Magia de los Datos ⏰ 2 minutos</h3>
+                            <p>(El facilitador conecta este juego con la futura tecnología que usarán).</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant">¿Saben por qué es tan importante aprender a describir las cosas así? Porque muy pronto, vamos a conocer a una IA mágica llamada <strong>WisprFlow</strong>. A esa IA, le vamos a susurrar una descripción, como las que acabamos de hacer, por ejemplo: 'un sol amarillo brillante en un cielo azul con nubes blancas y suaves'... ¡Y la IA lo dibujará para nosotros! La IA tomará nuestros datos de voz y los convertirá en una imagen. ¡Magia! Pero solo funciona si le damos buenos datos.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="activity-card" id="activity-3">
+                 <h2>⚡ Actividad 3: Conectando con la Próxima Misión ⏰ 5 minutos</h2>
+                <p>Cerrar la sesión de forma cohesionada y generar expectación para la próxima clase, conectando lo aprendido con las futuras actividades.</p>
+                <div class="steps">
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 1: Conexión y Cierre ⏰ 5 minutos</h3>
+                            <p>El facilitador cierra la sesión resumiendo los conceptos clave y anticipando la próxima clase.</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                 <p class="dialogue assistant">¡Equipo de entrenadores de IA, lo han vuelto a hacer! Hoy descubrieron el secreto más grande de las computadoras: ¡su comida favorita es la información! Aprendimos que los <strong>datos</strong> son los pequeños detalles que describen el mundo, y que <strong>clasificar</strong> es cómo las máquinas ordenan esos datos para poder entenderlos.</p>
+                                 <p class="dialogue assistant">También entrenaron sus súper-ojos de IA para ver el mundo no como cosas, sino como un montón de información fascinante. Están listos para el siguiente paso.</p>
+                                 <p class="dialogue assistant">La próxima vez, dejaremos de ser robots y máquinas, y volveremos a nuestro taller digital, a <strong>ScratchJr</strong>. Y con todo lo que aprendimos hoy y la semana pasada sobre secuencias, ¡finalmente le daremos vida a nuestros personajes! Vamos a crear nuestro primer gran proyecto de animación. ¡Va a ser épico! ¡Gran trabajo hoy, Genios!</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
 </html>
